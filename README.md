@@ -4,7 +4,9 @@
 
 > 单文件脚本 `manager.ps1`，无需安装，不修改系统，所有配置保存在 `%TEMP%\ComfyUI_Manager_Config.json`。
 
-![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-blue) ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-lightgrey) ![License](https://img.shields.io/badge/License-MIT-green)
+![PowerShell](https://img.shields.io/badge/PowerShell-5.1%2B-blue) ![Platform](https://img.shields.io/badge/Platform-Windows%2010%2F11-lightgrey) ![License](https://img.shields.io/badge/License-MIT-green) ![Sponsor](https://img.shields.io/badge/%E8%B5%9E%E5%8A%A9-Alipay-1677FF)
+
+> ☕ 如果这个工具帮到了你，欢迎到文末 [赞助支持](#赞助支持-) 请作者喝杯咖啡。
 
 ## 功能一览
 
@@ -36,6 +38,9 @@
 管理器4/
 ├── manager.ps1            # 主程序（单文件，约 3100 行）
 ├── ceshi.bat              # 启动脚本（双击运行）
+├── 启动管理器.bat         # 启动脚本（与 ceshi.bat 等价，二选一即可）
+├── docs/sponsor/         # 赞助收款码
+│   └── alipay.png
 └── webview2/              # WebView2 托管 DLL（已附带，开箱即用）
     ├── Microsoft.Web.WebView2.Core.dll
     ├── Microsoft.Web.WebView2.WinForms.dll
@@ -73,6 +78,21 @@
 - 依赖冲突检测 / 空壳目录删除默认不勾选任何项，执行前会再次弹窗确认；删除操作带路径安全检查（仅允许 site-packages 或 ComfyUI 根目录下的同名目录）
 - 本项目只是本地管理脚本，不包含 ComfyUI 本体及任何模型文件
 - 使用本工具产生的任何环境变更风险由使用者自行承担
+
+## 赞助支持 ❤
+
+本项目完全免费、开源（MIT），没有任何付费墙或广告。如果它为你节省了折腾环境的时间，欢迎自愿赞助，金额随意，完全不影响任何功能。
+
+<table>
+<tr>
+<td align="center">
+<img src="docs/sponsor/alipay.png" alt="支付宝收款码" width="220"><br>
+<b>支付宝扫码赞赏</b>
+</td>
+</tr>
+</table>
+
+赞助时可以在备注里留一句你想说的（比如希望增加的功能），我会优先考虑。感谢每一位支持者 🙏
 
 ## 许可证
 
