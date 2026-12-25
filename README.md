@@ -8,6 +8,12 @@
 
 > ☕ 如果这个工具帮到了你，欢迎到文末 [赞助支持](#赞助支持-) 请作者喝杯咖啡。
 
+## 界面预览
+
+| 管理器主界面（实例配置 / 环境与 CUDA 工具 / 插件管理） | 创作平台（单实例：内嵌浏览器 + 命令行控制台） | 创作平台（双实例：按端口分标签，互不覆盖） |
+| --- | --- | --- |
+| ![管理器主界面](docs/screenshots/manager-main.png) | ![创作平台单实例](docs/screenshots/platform-single.png) | ![创作平台多实例](docs/screenshots/platform-multi.png) |
+
 ## 功能一览
 
 ### 管理器（实例管理）
@@ -41,6 +47,7 @@
 ├── 启动管理器.bat         # 启动脚本（与 ceshi.bat 等价，二选一即可）
 ├── docs/sponsor/         # 赞助收款码
 │   └── alipay.png
+├── docs/screenshots/     # README 界面预览截图
 └── webview2/              # WebView2 托管 DLL（已附带，开箱即用）
     ├── Microsoft.Web.WebView2.Core.dll
     ├── Microsoft.Web.WebView2.WinForms.dll
