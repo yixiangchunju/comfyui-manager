@@ -12,7 +12,13 @@
 
 | 管理器主界面（实例配置 / 环境与 CUDA 工具 / 插件管理） | 创作平台（单实例：内嵌浏览器 + 命令行控制台） | 创作平台（双实例：按端口分标签，互不覆盖） |
 | --- | --- | --- |
-| ![管理器主界面](docs/screenshots/manager-main.png) | ![创作平台单实例](docs/screenshots/platform-single.png) | ![创作平台多实例](docs/screenshots/platform-multi.png) |
+| ![管理器主界面](docs/screenshots/manager-main.png) | ![创作平台单实例](docs/screenshots/platform-single.png) | ![创作平台多实例](docs/screenshots/platform-multi.png)
+
+## 演示视频
+
+<video src="docs/demo/demo.mp4" controls width="100%" poster="docs/screenshots/manager-main.png"></video>
+
+> 视频约 75 秒：先在管理器中查看多实例配置与功能按钮，再切到创作平台查看内嵌的 ComfyUI 界面与右侧真实命令行控制台。
 
 ## 功能一览
 

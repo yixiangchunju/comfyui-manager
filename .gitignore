@@ -14,3 +14,10 @@ desktop.ini
 
 # 本地运行配置（默认保存在 %TEMP%，若误放到项目目录也忽略）
 ComfyUI_Manager_Config.json
+
+# 录屏中间产物（只保留最终 demo.mp4）
+docs/demo/raw.mp4
+docs/demo/frames/
+docs/demo/frames2/
+docs/demo/frames3/
+docs/demo/build/

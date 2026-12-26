@@ -257,7 +257,13 @@ function Save-CurrentConfig {
     if (Test-Path "$path\ComfyUI") { $path = "$path\ComfyUI" }
     if (!(Test-Path "$path\main.py")) { $status.Text = "未找到 main.py，请检查路径"; return }
     $python = Find-EnvPython $env
-    if (!$python) { $status.Text = "找不到 Conda 环境: $env"; return }
+    if (!$python) {
+        $candVenv = Join-Path $path "venv\Scripts\python.exe"
+        $candVenv2 = Join-Path $path "Scripts\python.exe"
+        if (Test-Path $candVenv) { $python = $candVenv }
+        elseif (Test-Path $candVenv2) { $python = $candVenv2 }
+    }
+    if (!$python) { $status.Text = "找不到 Conda 环境或 venv: $env"; return }
     $batFile = $comboStartBat.Tag
     $script:Configs[$configName] = @{
         Name = $configName
